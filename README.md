@@ -1,4 +1,4 @@
-# Práctica 4.3 Introducción a CSS Flexbox
+# Práctica 4.2 Introducción a CSS Flexbox
 
 ## Parte 1
 
