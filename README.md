@@ -46,7 +46,7 @@ La interfaz deberá incluir, como mínimo, las siguientes zonas, utilizando las 
 
 Se utilizará **CSS Grid Layout** para:
 - Estructura general de la página: header, main, aside y footer.
-- Distribución de una colección de al menos seis tarjetas.
+- Distribución de una colección de al menos seis componentes.
 - Reorganización de los elementos según el tamaño de pantalla.
 - Definición de filas, columnas, áreas y separación entre elementos. definir la estructura general de la página. 
 
@@ -58,7 +58,7 @@ Se utilizará Flexbox para:
 
 El siguiente esquema muestra un ejemplo de cómo pueden combinarse ambos sistemas de maquetación:
 
-![Ejemplo de estructura con Flexbox y CSS Grid](media/estructura-flex-grid.png)
+![](media/estructura-flex-grid.png)
 
 ### Menú de navegación
 
@@ -103,11 +103,11 @@ Adapta la interfaz desarrollada para que pueda visualizarse correctamente en, al
 | Tablet      | 768px               |
 | Móvil       | 375px               |
 
-Utiliza las propiedades de Flexbox y Grid, junto con las **media queries** que consideres necesarias.
+Utiliza las propiedades de Flexbox y Grid, junto con las **@media queries** que consideres necesarias.
 
 El siguiente esquema muestra un ejemplo de cómo podría reorganizarse la interfaz:
 
-![Adaptación responsive de la interfaz](media/estructura_responsive.png)
+![](media/estructura_responsive.png)
 
 ### Herramientas de desarrollo
 
@@ -124,14 +124,7 @@ Identifica las principales propiedades responsables de la distribución de cada 
 
 #### Uso de herramientas de IA
 
-Durante el desarrollo del mini-proyecto puedes utilizar herramientas de inteligencia artificial como apoyo al diseño, la generación de código o la resolución de problemas.
-
-Algunas herramientas que puedes utilizar son:
-
-- [ChatGPT](https://chatgpt.com/).
-- [Claude](https://claude.ai/).
-- [v0](https://v0.app/).
-- [UI Prompt](https://uiprompt.art/).
+Durante el desarrollo del mini-proyecto puedes utilizar herramientas de **inteligencia artificial** como apoyo al diseño, la generación de código o la resolución de problemas.
 
 Si has utilizado alguna herramienta de IA, incluye en la documentación de la práctica:
 
