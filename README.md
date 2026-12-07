@@ -32,7 +32,7 @@ Realiza capturas de pantalla que muestren el nivel máximo alcanzado.
 
 Diseña y desarrolla una interfaz web de temática libre utilizando conjuntamente **Flexbox y CSS Grid Layout**.
 
-Puedes elegir la temática, los colores, las tipografías, las imágenes y el estilo visual de tu interfaz.
+Debes de elegir la temática, colores, tipografías, imágenes y el estilo visual (guía de estilo) de tu interfaz web, coherente con la temática que vayas a trabajar.
 
 ### Estructura de la interfaz
 
@@ -50,8 +50,8 @@ Se utilizará **CSS Grid Layout** para:
 - Reorganización de los elementos según el tamaño de pantalla.
 - Definición de filas, columnas, áreas y separación entre elementos. definir la estructura general de la página. 
 
-Se utilizará Flexbox para:
-- Menú de navegación con al menos cuatro enlaces y un logo SVG.
+Se utilizará **Flexbox** para:
+- Menú de navegación con al menos cuatro enlaces y un logo **SVG**.
 - Distribución del contenido interno de las tarjetas.
 - Alineación de botones, iconos o textos.
 - Agrupación y distribución de otros elementos de la interfaz.
@@ -66,14 +66,12 @@ El menú creado mediante **Flexbox** deberá incluir:
 
 - Un nombre o título identificativo.
 - Un logotipo en formato SVG.
-- Al menos cuatro enlaces relacionados con la temática elegida.
+- Al menos cuatro enlaces relacionados con la temática elegida (al menos dos dentro de la misma página)
 - Una distribución adecuada de los elementos mediante Flexbox.
 - La posibilidad de reorganizar los elementos cuando disminuya el espacio disponible.
 - Una cabecera o menú que permanezca visible al hacer scroll, utilizando `sticky` o `fixed`.
 
 Personaliza libremente los colores, las fuentes y el diseño del menú.
-
-Los enlaces no tienen que dirigir necesariamente a otras páginas reales.
 
 ### Contenido principal
 
@@ -117,8 +115,8 @@ Utiliza el inspector de elementos del navegador (F12) para visualizar los conten
 
 Realiza dos capturas de pantalla:
 
-- Una en la que se visualice un contenedor Flexbox y su distribución de elementos.
-- Otra en la que se visualice un contenedor Grid con sus filas, columnas o áreas.
+- Una en la que se visualice un **contenedor Flexbox** y su distribución de elementos.
+- Otra en la que se visualice un **contenedor Grid** con sus filas, columnas o áreas.
 
 Identifica las principales propiedades responsables de la distribución de cada contenedor.
 
@@ -130,9 +128,7 @@ Si has utilizado alguna herramienta de IA, incluye en la documentación de la pr
 
 - La herramienta utilizada.
 - Un ejemplo de los prompts empleados.
-- Al menos dos modificaciones realizadas manualmente sobre
-  el código generado, explicando su finalidad.
-- Algún problema, limitación o resultado inesperado que
-  hayas encontrado, si procede.
+- Al menos dos modificaciones realizadas manualmente sobre el código generado, explicando su finalidad.
+- Algún problema, limitación o resultado inesperado que hayas encontrado, si procede.
 
 Independientemente de las herramientas utilizadas, deberás comprender el código entregado y ser capaz de explicar y modificar sus propiedades CSS.
