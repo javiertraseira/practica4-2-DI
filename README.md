@@ -24,17 +24,19 @@ Finaliza el tutorial **Learn CSS: Layout with Flexbox de Codecademy** de la part
 
 Resuelve y practica los ejercicios de **CSS Grid** disponibles en el recurso interactivo GridGarden: <https://cssgridgarden.com/>
 
-Realiza capturas de pantalla que muestren el nivel máximo alcanzado.
+Realiza capturas de pantalla que muestren el nivel máximo alcanzado (no hace falta hacer todos los niveles).
 
 ## Parte 2 Mini-proyecto: diseño de una interfaz web
 
-**Entorno de trabajo:** Visual Studio Code.
+**Entorno de trabajo:** Visual Studio Code y un navegador web.
 
 Diseña y desarrolla una interfaz web de temática libre utilizando conjuntamente **Flexbox y CSS Grid Layout**.
 
 Debes de elegir la temática, colores, tipografías, imágenes y el estilo visual (guía de estilo) de tu interfaz web, coherente con la temática que vayas a trabajar.
 
 ### Estructura de la interfaz
+
+Utiliza **CSS Grid Layout** para definir la estructura general de la página, estableciendo las filas, columnas, áreas y separaciones necesarias.
 
 La interfaz deberá incluir, como mínimo, las siguientes zonas, utilizando las etiquetas semánticas correspondientes de HTML:
 
@@ -44,29 +46,22 @@ La interfaz deberá incluir, como mínimo, las siguientes zonas, utilizando las 
 - `aside`: contenido complementario o barra lateral.
 - `footer`: pie de página.
 
-Se utilizará **CSS Grid Layout** para:
-- Estructura general de la página: header, main, aside y footer.
-- Distribución de una colección de al menos seis componentes.
-- Reorganización de los elementos según el tamaño de pantalla.
-- Definición de filas, columnas, áreas y separación entre elementos. definir la estructura general de la página. 
+Se utilizará **Flexbox** para el **menú superior de navegación** de dicha web.
 
-Se utilizará **Flexbox** para:
-- Menú de navegación con al menos cuatro enlaces y un logo **SVG**.
-- Distribución del contenido interno de las tarjetas.
-- Alineación de botones, iconos o textos.
-- Agrupación y distribución de otros elementos de la interfaz.
-
-El siguiente esquema muestra un ejemplo de cómo pueden combinarse ambos sistemas de maquetación:
+El siguiente esquema muestra un ejemplo de cómo pueden combinarse Flexbox y CSS Grid en una misma interfaz:
 
 ![](media/estructura-flex-grid.png)
 
+> El esquema es orientativo. Puedes distribuir las diferentes zonas de la interfaz según las necesidades de tu diseño.
+
+
 ### Menú de navegación
 
-El menú creado mediante **Flexbox** deberá incluir:
+Diseña un menú de navegación utilizando **Flexbox** que incluya:
 
 - Un nombre o título identificativo.
-- Un logotipo en formato SVG.
-- Al menos cuatro enlaces relacionados con la temática elegida (al menos dos dentro de la misma página)
+- Un logotipo en formato **SVG**.
+- Al menos cuatro enlaces relacionados con la temática elegida, de los cuales al menos dos deberán dirigir a secciones de la propia página.
 - Una distribución adecuada de los elementos mediante Flexbox.
 - La posibilidad de reorganizar los elementos cuando disminuya el espacio disponible.
 - Una cabecera o menú que permanezca visible al hacer scroll, utilizando `sticky` o `fixed`.
@@ -75,7 +70,7 @@ Personaliza libremente los colores, las fuentes y el diseño del menú.
 
 ### Contenido principal
 
-El contenido principal deberá incluir una colección de al menos **seis elementos visuales**, adaptados a la temática elegida.
+El contenido principal deberá incluir una colección de al menos **cuatro elementos visuales**, adaptados a la temática elegida.
 
 Por ejemplo:
 
@@ -89,7 +84,7 @@ Utiliza **CSS Grid** para distribuir los elementos en filas y columnas.
 
 Cada tarjeta deberá contener varios elementos, como imágenes, títulos, descripciones, etiquetas, botones o iconos.
 
-Utiliza **Flexbox** para distribuir el contenido interno de las tarjetas o agrupar sus elementos.
+Puedes utilizar **Flexbox** para distribuir el contenido interno de las tarjetas o agrupar sus elementos.
 
 ### Adaptación responsive
 
@@ -101,7 +96,7 @@ Adapta la interfaz desarrollada para que pueda visualizarse correctamente en, al
 | Tablet      | 768px               |
 | Móvil       | 375px               |
 
-Utiliza las propiedades de Flexbox y Grid, junto con las **@media queries** que consideres necesarias.
+Utiliza las propiedades de Flexbox y Grid, junto con las **media queries (`@media`)** que consideres necesarias.
 
 El siguiente esquema muestra un ejemplo de cómo podría reorganizarse la interfaz:
 
